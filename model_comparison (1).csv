@@ -1,0 +1,4 @@
+Model,Accuracy
+Logistic Regression,0.7777777777777778
+Decision Tree,0.7222222222222222
+SVM,0.6666666666666666
